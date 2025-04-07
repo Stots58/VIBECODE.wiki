@@ -1,5 +1,6 @@
 Welcome to the VIBECODE wiki!
-Deployment Document: Avoiding Your Extroverted Friends
+
+Avoiding Your Extroverted Friends
 Project Summary
 Avoiding Your Extroverted Friends is a browser-based game developed using HTML, CSS, and JavaScript. The entire game is contained in a single file titled Avoiding Your Extroverted Friends.html.
 
